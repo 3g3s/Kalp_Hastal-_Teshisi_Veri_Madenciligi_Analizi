@@ -1,0 +1,47 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[turkish]{babel}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\title{Kalp Hastalığı Teşhisinde Veri Madenciliği Uygulaması}
+\author{Adın Soyadın}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Problem Tanımı ve Literatür}
+Bu çalışma, klinik veri setleri kullanılarak kalp hastalığı teşhisinde makine öğrenmesi modellerinin başarısını analiz etmeyi amaçlamaktadır.
+
+\section{Veri Hazırlığı}
+Veri seti üzerinde gürültü giderme ve ön işleme süreçleri tamamlanmıştır.
+
+\section{Model Seçimi ve Uygulama}
+Proje kapsamında Naïve Bayes, J48, k-NN ve Random Forest algoritmaları kullanılmıştır. Random Forest için elde edilen sonuçlar aşağıdadır:
+
+\section{Değerlendirme}
+Modellerin karşılaştırmalı analizi şu şekildedir:
+\begin{itemize}
+    \item \textbf{Naïve Bayes:} \%85.71 Doğruluk, 0.915 ROC.
+    \item \textbf{Random Forest:} \%85.71 Doğruluk, 0.925 ROC.
+    \item \textbf{J48:} \%78.57 Doğruluk (Yüksek şeffaflık).
+\end{itemize}
+
+\section{Sonuç ve İş Değeri}
+Random Forest, yüksek ayırt edicilik gücüyle klinik karar destek sistemleri için en uygun model olarak öne çıkmaktadır. J48 ise hekimlerin tanı sürecini takip edebilmesi adına açıklanabilir yapay zeka (XAI) aracı olarak değerlidir.
+
+\section{Takım İçi Rol Dağılımı}
+Tüm süreç (veri temizleme, model eğitimi, analiz, raporlama) tek bir araştırmacı tarafından yürütülmüştür.
+
+\section{Kaynakça}
+\begin{itemize}
+    \item Witten, I. H., Frank, E., \& Hall, M. A. (2016). \textit{Data Mining}.
+    \item Breiman, L. (2001). "Random Forests." \textit{Machine Learning}.
+    \item \url{https://archive.ics.uci.edu/ml/datasets/heart+disease}
+\end{itemize}
+
+\end{document}
